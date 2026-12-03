@@ -84,3 +84,7 @@ bindkey '\e[A' up-line-or-beginning-search
 bindkey '\e[B' down-line-or-beginning-search
 bindkey '\eOA' up-line-or-beginning-search
 bindkey '\eOB' down-line-or-beginning-search
+
+# Ctrl+U (also sent by Cmd+Backspace in Ghostty) deletes only the text
+# before the cursor, as in bash, instead of zsh's default whole-line delete.
+bindkey '^U' backward-kill-line

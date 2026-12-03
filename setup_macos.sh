@@ -127,7 +127,7 @@ safe_copy "$CONFIG_SRC/zsh/zimrc" "$ZIM_CONFIG_FILE"
 safe_copy "$CONFIG_SRC/tmux/tmux.conf" "$HOME/.tmux.conf"
 safe_copy "$CONFIG_SRC/tmux/tmux-status.conf" "$HOME/.tmux-status.conf"
 safe_copy "$CONFIG_SRC/nvim/init.lua" "$XDG_CONFIG_HOME/nvim/init.lua"
-safe_copy "$CONFIG_SRC/ghostty/config" "$XDG_CONFIG_HOME/ghostty/config.ghostty"
+safe_copy "$CONFIG_SRC/ghostty/config" "$HOME/Library/Application Support/com.mitchellh.ghostty/config.ghostty"
 install_zim_modules
 
 # --- 4. MacOS Specific Fixes ---

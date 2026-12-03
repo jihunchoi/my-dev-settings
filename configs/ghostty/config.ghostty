@@ -6,4 +6,4 @@ shell-integration-features = ssh-env,ssh-terminfo
 
 bell-features = border,title,no-audio,no-system,no-attention
 
-# Font and theme are intentionally left to Ghostty's defaults or personal config.
+# Font and theme are intentionally left unset to use Ghostty's defaults.

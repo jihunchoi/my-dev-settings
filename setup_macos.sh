@@ -38,9 +38,9 @@ safe_copy() {
 }
 
 deploy_ghostty_config() {
-    local managed_config="$XDG_CONFIG_HOME/ghostty/my-dev-settings.conf"
-    # The legacy filename is supported by both older and newer Ghostty versions.
-    local user_config="$HOME/Library/Application Support/com.mitchellh.ghostty/config"
+    local managed_config="$XDG_CONFIG_HOME/ghostty/shared.ghostty"
+    # Ghostty 1.3+ main config file; Cmd+, opens this file.
+    local user_config="$HOME/Library/Application Support/com.mitchellh.ghostty/config.ghostty"
     local include_line="config-file = \"$managed_config\""
 
     safe_copy "$CONFIG_SRC/ghostty/config" "$managed_config"
